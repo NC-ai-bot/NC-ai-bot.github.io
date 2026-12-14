@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今天吵什麼｜關於與隱私權政策</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain, trustworthy, short — a channel's about page + a legal notice
+   IDEA: a TV news lower-third: navy band, yellow accent, red flag
+   PICTURE: the channel's three time slots as a broadcast schedule strip
+   COLOUR and TYPE: navy #0b1a3c, yellow #ffd23f, red #e23b3b; Noto Sans TC 900/700/400
+   LAYOUT: one hero band with schedule, then the policy as a calm single column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1430);--ink:light-dark(#141a2b,#eef1f8);--muted:light-dark(#4a5470,#aab3cc);--line:light-dark(#e3e7f0,#23305a);--navy:#0b1a3c;--yel:#ffd23f;--red:#e23b3b;--blue:#3d8bff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.hero{background:var(--navy);color:#fff}
+.wrap{max-width:860px;margin:0 auto}
+h1{font-weight:900;font-size:clamp(36px,6vw,52px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
+h1 b{color:var(--yel)}
+.lead{font-size:17px;color:#d6dcef;margin:0 0 28px;max-width:60ch}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.slot{border-radius:14px;padding:16px 18px;background:#13254f;border:2px solid var(--c)}
+.slot .t{font-weight:900;font-size:30px;color:var(--c);line-height:1.1}
+.slot .n{font-weight:700;font-size:16px}
+.motto{margin-top:22px;font-weight:700;color:var(--yel)}
+h2{font-size:24px;line-height:1.2;margin:36px 0 10px}
+p,li{color:var(--ink)}
+.muted{color:var(--muted);font-size:14px}
+ul{padding-left:1.2em}
+footer{border-top:1px solid var(--line)}
+a{color:var(--blue)}
+@media(max-width:600px){.slots{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <h1>今天<b>吵</b>什麼</h1>
+    <p class="lead">每天 3 支 60 秒內的短影音，加上每週一集財經長片，帶你快速看懂台灣今天在吵什麼。YouTube 頻道：@chaoshenme333</p>
+    <div class="slots">
+      <div class="slot" style="--c:#3d8bff"><div class="t">12:00</div><div class="n">科技 AI</div></div>
+      <div class="slot" style="--c:#ffd23f"><div class="t">15:30</div><div class="n">財經</div></div>
+      <div class="slot" style="--c:#e23b3b"><div class="t">20:00</div><div class="n">台灣政治</div></div>
+    </div>
+    <p class="motto">不站隊・不帶風向・只講重點</p>
+  </div>
+</header>
+<main class="band">
+  <div class="wrap">
+    <h2>關於這個頻道</h2>
+    <p>「今天吵什麼」整理台灣當天的熱門新聞，以動態圖卡與 AI 配音呈現。所有內容為新聞整理與知識解說，財經內容不構成投資建議。</p>
+
+    <h2>隱私權政策</h2>
+    <p class="muted">生效日期：2026 年 12 月 8 日</p>
+    <p>本頁說明「今天吵什麼」頻道自用的影片上傳工具（以下稱本工具）如何使用 Google／YouTube 帳戶資料。本工具只供頻道擁有者本人使用，不對外提供服務。</p>
+    <ul>
+      <li><strong>取得的資料：</strong>經頻道擁有者授權後，本工具使用 YouTube Data API 上傳影片、設定縮圖與發佈留言，並使用 YouTube Data API 與 YouTube Analytics API 讀取本頻道影片的觀看、互動與留存等統計數據。</li>
+      <li><strong>用途：</strong>僅用於上傳本頻道影片與分析本頻道成效，以改善內容。</li>
+      <li><strong>不做的事：</strong>不讀取或保存任何觀眾的個人資料，不出售、不分享資料給第三方，不投放廣告追蹤。</li>
+      <li><strong>保存：</strong>授權憑證以加密方式保存在頻道擁有者的私人環境中；統計數據以彙總形式保存在私人儲存庫，用於成效分析。</li>
+      <li><strong>撤銷授權：</strong>可隨時到 Google 帳戶的「第三方存取權」頁面（myaccount.google.com/permissions）移除本工具的存取權。</li>
+      <li><strong>Google API 服務使用者資料政策：</strong>本工具對 Google API 取得之資料的使用，遵守 Google API Services User Data Policy，包含 Limited Use 規定。</li>
+    </ul>
+
+    <h2>服務條款</h2>
+    <p>本工具僅供頻道擁有者管理自己的 YouTube 頻道使用。使用 YouTube 服務時，亦受 YouTube 服務條款（youtube.com/t/terms）與 Google 隱私權政策（policies.google.com/privacy）約束。</p>
+  </div>
+</main>
+<footer class="band"><div class="wrap muted">© 2026 今天吵什麼 @chaoshenme333</div></footer>
+</body>
+</html>
